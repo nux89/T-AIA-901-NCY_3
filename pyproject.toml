@@ -1,0 +1,11 @@
+[project]
+name = "t-aia-901-ncy-3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.0.3",
+    "pandas>=2.2.3",
+    "speechrecognition>=3.10.4",
+]
