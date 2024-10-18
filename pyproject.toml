@@ -7,5 +7,6 @@ requires-python = ">=3.12"
 dependencies = [
     "flask>=3.0.3",
     "pandas>=2.2.3",
+    "spacy>=3.8.2",
     "speechrecognition>=3.10.4",
 ]
