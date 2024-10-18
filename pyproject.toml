@@ -1,7 +1,7 @@
 [project]
 name = "t-aia-901-ncy-3"
 version = "0.1.0"
-description = "Add your description here"
+description = "The Travel Order Resolver project aims to develop a Natural Language Processing system that interprets French text-based travel commands, identifies departure and destination locations, and generates optimal train itineraries, with voice recognition capabilities"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
