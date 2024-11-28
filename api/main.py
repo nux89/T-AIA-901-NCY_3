@@ -40,7 +40,6 @@ async def speech(audio: UploadFile = File(...)):
     if audio.content_type not in ["audio/wav", "audio/webm", "audio/opus"]:
         raise HTTPException(status_code=400, detail="Le fichier doit être au format WAV, WebM ou Opus.")
 
-
     try:
         # Sauvegarder temporairement le fichier original
         with tempfile.NamedTemporaryFile(delete=False, suffix=".webm") as temp_audio:
