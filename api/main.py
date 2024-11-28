@@ -1,54 +1,62 @@
 from fastapi import FastAPI, File, UploadFile, HTTPException
 from pathlib import Path
 from fastapi.middleware.cors import CORSMiddleware
-from google.cloud import speech
 import os
 import tempfile
+import logging
+import subprocess
 from utils.speech_to_text import speech_to_text_from_audio
+
+logging.basicConfig(level=logging.INFO)
 
 app = FastAPI()
 
-# Répertoire pour sauvegarder les fichiers audio
 UPLOAD_FOLDER = Path("uploaded_files")
 UPLOAD_FOLDER.mkdir(exist_ok=True)
 
-# Configuration Google Cloud Speech-to-Text
 os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = 'google_secret_key.json'
-client = speech.SpeechClient()
 
-# Configuration du middleware CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # Origines autorisées
+    allow_origins=["http://localhost:3000"],
     allow_credentials=True,
-    allow_methods=["*"],  # Méthodes autorisées (GET, POST, etc.)
-    allow_headers=["*"],  # En-têtes autorisés
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
+
+def convert_to_wav(input_path: str, output_path: str):
+    """Convertit un fichier audio en WAV compatible."""
+    try:
+        subprocess.run([
+            "ffmpeg", "-i", input_path, "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", output_path
+        ], check=True)
+    except subprocess.CalledProcessError as e:
+        raise RuntimeError(f"Erreur lors de la conversion audio : {str(e)}")
 
 @app.post("/api/speech/")
 async def speech(audio: UploadFile = File(...)):
-    """Endpoint pour recevoir un fichier audio et le transcrire en texte."""
-    if audio.content_type != "audio/wav":
-        raise HTTPException(status_code=400, detail="Le fichier doit être au format WAV.")
+    logging.info(f"Fichier reçu : {audio.filename}, Type : {audio.content_type}")
+
+    if audio.content_type not in ["audio/wav", "audio/webm", "audio/opus"]:
+        raise HTTPException(status_code=400, detail="Le fichier doit être au format WAV, WebM ou Opus.")
 
     try:
-
-                # Sauvegarder le fichier reçu dans le dossier
-        file_path = UPLOAD_FOLDER / audio.filename
-        with file_path.open("wb") as f:
-            f.write(await audio.read())
-        print(f"Fichier sauvegardé : {file_path}")
-
-        # Sauvegarder temporairement le fichier
-        with tempfile.NamedTemporaryFile(delete=False, suffix=".wav") as temp_audio:
+        # Sauvegarder temporairement le fichier original
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".webm") as temp_audio:
             temp_audio.write(await audio.read())
             temp_audio_path = temp_audio.name
+            logging.info(f"Fichier temporaire : {temp_audio_path}")
+
+        # Convertir en WAV
+        converted_audio_path = temp_audio_path.replace(".webm", ".wav")
+        convert_to_wav(temp_audio_path, converted_audio_path)
 
         # Transcrire l'audio en texte
-        transcription_result = speech_to_text_from_audio(temp_audio_path)
+        transcription_result = speech_to_text_from_audio(converted_audio_path)
 
-        # Supprimer le fichier temporaire après traitement
+        # Nettoyage
         os.remove(temp_audio_path)
+        os.remove(converted_audio_path)
 
         return {
             "success": True,
@@ -62,8 +70,3 @@ async def speech(audio: UploadFile = File(...)):
         raise HTTPException(status_code=500, detail=str(re))
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Une erreur inattendue est survenue : {str(e)}")
-
-
-@app.get("/api/")
-async def root():
-    return {"message": "Hello World"}

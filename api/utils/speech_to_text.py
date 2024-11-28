@@ -27,6 +27,7 @@ def text_to_speech(text, language='fr'):
 def speech_to_text_from_audio(audio_path):
     """Transcrit un fichier audio WAV en texte."""
     recognizer = sr.Recognizer()
+    print(f"Tentative de traitement de l'audio : {audio_path}")
 
     # Charger l'audio depuis un fichier
     with sr.AudioFile(audio_path) as source:
