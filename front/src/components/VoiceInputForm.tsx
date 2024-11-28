@@ -50,7 +50,7 @@ export default function VoiceInputForm() {
     }
 
     mediaRecorderRef.current.onstop = async () => {
-      const audioBlob = new Blob(audioChunksRef.current, { type: 'audio/wav' })
+      const audioBlob = new Blob(audioChunksRef.current, { type: mediaRecorderRef.current?.mimeType || 'audio/webm' })
       await sendAudioToApi(audioBlob)
     }
 
@@ -86,19 +86,22 @@ export default function VoiceInputForm() {
 
     try {
       const formData = new FormData()
-      formData.append('file', audioBlob, 'audio.wav')
+      formData.append('audio', audioBlob, 'audio.webm')
 
-      const response = await fetch('/api/upload-audio', {
+      const response = await fetch('http://localhost:8000/api/speech/', {
         method: 'POST',
         body: formData,
       })
 
+      console.log(response)
+
       if (!response.ok) {
-        throw new Error('Échec de l\'envoi du fichier audio.')
+        const errorMessage = await response.text();
+        throw new Error(errorMessage || 'Échec de l\'envoi du fichier audio.')
       }
 
       const data = await response.json()
-      setResult(`Résultat : ${data.message}`)
+      setResult(`Transcription : ${data.transcription}`)
     } catch (error: any) {
       setUploadError(error.message || 'Une erreur est survenue lors de l\'envoi.')
     } finally {
