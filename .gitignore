@@ -146,3 +146,4 @@ node_modules/
 .DS_Store
 front/.DS_Store
 front/google_secret_key.json
+google_secret_key.json
