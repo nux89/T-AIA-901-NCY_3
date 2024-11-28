@@ -142,3 +142,5 @@ cython_debug/
 
 # Tous les node_modules
 node_modules/
+.DS_Store
+front/.DS_Store
