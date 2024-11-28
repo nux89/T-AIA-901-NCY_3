@@ -46,6 +46,13 @@ Ce README explique comment initialiser le projet en utilisant `uv` pour gérer l
    uv pip install -r pyproject.toml
    ```
 
+5. **Installer le model nlp**
+
+   Installer le model "fr_core_news_md" 
+   spacy download fr_core_news_md
+
+   Pour apple silicon installer https://github.com/explosion/thinc-apple-ops pour optimiser l'inférence
+
 ## Remarques
 
 - Assurez-vous d'avoir un fichier `pyproject.toml` valide dans le répertoire du projet avant d'exécuter la dernière commande.
