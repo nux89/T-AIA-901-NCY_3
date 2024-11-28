@@ -140,7 +140,9 @@ cython_debug/
 *.uvprojx
 *.uvoptx
 
-# Tous les node_modules
+# Front
+front/node_modules/
 node_modules/
 .DS_Store
 front/.DS_Store
+front/google_secret_key.json
