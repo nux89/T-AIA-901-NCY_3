@@ -60,7 +60,7 @@ def find_station(nom_commune, df, seuil=80):
         # Trouver la ligne correspondante dans le DataFrame
         ligne_correspondante = df[df['commune'] == meilleure_correspondance[0]]
         if not ligne_correspondante.empty:
-            return ligne_correspondante['libelle'].tolist()  # Retourner la liste des libellés correspondants
+            return set(ligne_correspondante['libelle'].tolist()) # Retourner la liste des libellés correspondants
     return None
 
 def create_output_dict(itineraire, df):
