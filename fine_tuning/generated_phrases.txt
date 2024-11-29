@@ -1,0 +1,574 @@
+"Les chercheurs ont découvert que les plantes ont une capacité unique à purifier l'eau en absorbant les impuretés."
+"Les employés utilisent des outils numériques pour gérer leurs tâches quotidiennes."
+"Les scientifiques découvrent un nouveau médicament qui pourrait aider les personnes atteintes de maladie Alzheimer."
+"Le nouveau système de gestion des données permettra de réduire les erreurs de traitement."
+"La personne a reçu un appel téléphonique pendant son temps libre."
+"Le chat a mangé le plat de fromage."
+"La personne qui a acheté le ticket a été invitée à prendre place dans le train."
+"Le personnel de l'entreprise a décidé de mettre à jour le système de gestion des documents pour améliorer sa confidentialité."
+La personne qui a écrit le livre était très impressionnée par l'auteur.
+
+"Le chat a mangé les biscuits cette nuit."
+
+"Le chat a mangé le fromage à la crème."
+"La femme a acheté une nouvelle paire de chaussures."
+"La femme âgée a apporté son chien à l'ancienne maison."
+"La personne a vu une personne qui regardait une écran qui affichait des informations sur un projet qui avait été lancé il y a quelques années."
+Voici une phrase aléatoire :
+
+"Le nouveau système de navigation est très performant et améliore considérablement les précisions des cartes."
+"Dès le matin, il était déterminé à faire son exercice de yoga."
+"Les experts en sécurité informelle réfléchissent aux implications éthiques des technologies de reconnaissance vocale dans les environnements de travail."
+"C'est l'heure de prendre les choses en main et de faire quelque chose de réel."
+La personne a acheté des produits alimentaires chez le magasin.
+"Les machines ont gagné la guerre des robots mais les humains sont restés dans les nuages."
+"Cette nuit a été très sombre et l'étoile était presque invisible."
+"Le chat du roi a mangé le fromage."
+"Dès le moment où les étoiles commencent à s'éteindre, il est temps de prendre des décisions difficiles."
+"Le chat a mangé le fromage."
+"Le mystère du temps était résolu en dévoilant le secret caché derrière chaque coin."
+"Le personnage principal a découvert un objet mystérieux dans son cabinet."
+
+"Le robot a décidé de passer son week-end à jouer aux cartes avec ses amis."
+"Cette entreprise développe une nouvelle technologie de récupération de données."
+"La personne a décidé de prendre une décision sans regarder les conséquences."
+"La femme a acheté des chocolats et est allée voir ses amis après son travail."
+"Le chat a mangé le petit pain."
+"Les étoiles dans le ciel se réveillent chaque matin."
+"Le nouveau système de sécurité aura besoin d'un personnel spécifique."
+"Les enfants sont amusés à jouer avec les jouets dans leur chambre."
+"Les experts en intelligence artificielle ont décidé de développer un système capable de comprendre les sentiments humains."
+La personne a acheté les articles nécessaires pour le projet.
+"Le chat a mangé l'oreiller, mais il n'a pas encore mangé le reste du déjeuner."
+"Les enfants jouent avec des animaux dans le jardin."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le papier à essayage de la maison."
+
+"Le chat a mangé tous les biscuits sur le tapis."
+"Les objets personnels sont souvent les plus difficiles à perdre pendant l'hiver."
+
+C'est une phrase aléatoire qui peut être utile pour le modèle de reconnaissance d'entités nommées (NER) !
+Voici une phrase aléatoire sans référence à un lieu :
+
+"Les enfants aiment jouer avec des animaux virtuels."
+"Ce matin, j'ai fait du sport pour me sentir plus énergique pendant le jour."
+"Les animaux ont le pouvoir de communiquer avec les humains à travers des signaux électroniques."
+"Cela ressemble à une situation classique où les forces du bonheur doivent lutter contre les forces de la tristesse."
+"Les chats ont tendance à se réchauffer sur les genoux chauds."
+"Les enfants sont actuellement en train de créer un nouveau jeu vidéo avec leur groupe de amis."
+La personne qui possède le téléphone a demandé à son ami de l'aider à trouver les coordonnées.
+"Le chat a mangé le morceau de fromage qui était resté sur sa assiette."
+"Le personnage principal a décidé de mener une enquête sur les réseaux sociaux."
+"La personne a découvert une belle pièce de musique dans son téléphone."
+"Les chats ont des habits à trois têtes."
+"Les objets volants ont été détectés dans le ciel cette nuit."
+"Les élèves ont reçu des notes basses sur leur travail d'évaluation."
+
+C'est une phrase simple et neutre qui pourrait être utile pour le développement d'un modèle de reconnaissance d'entités nommées (NER).
+"C'est à l'heure actuelle le plus grand chien du monde."
+"C'est l'heure du lever du soleil."
+"Le personnage principale du roman est fasciné par l'histoire de son ancêtre qui a construit un pont en bois."
+"Les étoiles brillaient dans le ciel de nuit."
+"Le chat est toujours sur le canapé."
+"Les chats sont des animaux qui aiment manger du fromage."
+"Cela a été une décision difficile à prendre."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le fromage et est ensuite tombé sur son dos."
+"La personne a dit qu'elle avait oublié son cahier à la maison."
+"La personne qui a créé l'invention a décidé de la laisser dans le musée."
+"La personne qui avait un chien était très heureuse après avoir joué avec son compagnon fidèle."
+"Cela ressemble à une question de philosophie qui pourrait être intéressante à explorer plus en profondeur."
+La machine à café devait être en panne.
+"Les chats sont capables de faire des choses incroyables avec leur queue."
+La personne âgée a reçu le cadeau préféré.
+"Les personnes qui portent des vêtements en jersey sont souvent considérées comme plus confortables."
+"C'est un jour comme tout autre où les étoiles brillent dans le ciel nocturne."
+"Cela semble compliqué mais c'est tout à fait possible si on y prend le temps."
+"Le chat a mangé le fromage."
+"Le robot a décidé de quitter son travail pour explorer les profondeurs de l'univers."
+"Les experts en intelligence artificielle étudient actuellement les applications potentielles des réseaux de neurones dans le traitement du langage naturel."
+La recherche d'un livre  ancien est toujours amusante.
+"Les chats sont très curieux et adorent jouer avec les balles."
+"Les enfants ont apporté des fleurs colorées à leur amie."
+Voici une phrase aléatoire sans référence à un lieu : "Le chat a mangé le sac de papier."
+Voici une phrase aléatoire :
+
+"Le chat miaule fort après avoir mangé le gâteau."
+
+Si vous le souhaitez, je peux vous donner plusieurs options afin que vous puissiez créer votre dataset NER.
+La voiture roule très vite sur la route de Paris.
+"Le nouveau projet de développement fut mis en œuvre après plusieurs semaines de réflexion."
+"Les chats ont tendance à se coucher sur les étagères."
+"La lumière du soleil révèle les détails de l'histoire."
+"Les animaux sauvages sont souvent considérés comme des prédateurs pour les humains."
+"Les équipes de recherche ont découvert des preuves solides contre les maladies chroniques."
+"Les enfants jouaient avec les chats dans le parc sur un matin ensoleillé."
+"Cela ressemble à un problème classique à résoudre avec une solution simple et efficace."
+"Le chat était perdu dans le désert."
+"Découvrir de nouveaux mondes est un voyage dans l'inconnu."
+"Les émotions humaines sont souvent liées à des expériences personnelles et subjectives."
+"La personne qui a acheté le ticket est responsable de son arrivée tardive."
+La personne a apporté son propre système alimentaire.
+"Le chat a mangé le petit poulet sur le lit."
+La plateforme de streaming a décidé de lancer des fonctionnalités de recommandation personnalisées.
+"Le nombre de personnes qui ont été affectées par les précédents événements a considérablement augmenté dans le cours des semaines."
+"Le chat éclaire l'obscurité du coin."
+La machine à élever des chiens est peut-être la plus intelligente créature du monde.
+"Les équipes de recherche ont constaté que les techniques de mémoire artificielle sont essentielles aux progrès du traitement du langage naturel."
+"C'est une question difficile à répondre."
+"Le chat a déchiré le magnifique tissu noir."
+"D'un regard critique, l'histoire est souvent interprétée de manière erronée."
+"Les scientifiques ont découvert un moyen de communiquer avec des êtres intelligents."
+"Les objets volants sans moteur et les phénomènes météorologiques non explicites sont un sujet d'interêt grandissant dans la communauté scientifique."
+"C'est le dernier jour de mon voyage et je vais m'habiller pour aller au cinéma."
+"Les chats ont des queues très longues et sont très efficaces à attraper les souris."
+"Le système informatique a atteint une vitesse de réaction extrêmement rapide."
+"Les robots vont prendre notre monde avant qu'il soit trop tard."
+"Le chat de la bibliothèque est en train de jouer avec les livres."
+"Les chats sont connus pour leur capacité à se réchauffer rapidement."
+"Les enfants aiment jouer à l'extérieur avec leurs amis."
+"Cela se passerait probablement si on n'avait aucune idée."
+"Les chats sont très curieux et aiment souvent explorer les endroits secrets."
+Voici une phrase aléatoire :
+
+"La personne qui a emporté le cheval a été arrêtée."
+"Le personnage principal a découvert un trésor caché derrière le mur."
+"Les étoiles scintillent dans le ciel nocturne."
+"Le mystère du temps a été résolu par l'inventeur qui avait créé une machine capable de prédire les événements futurs avec précision."
+"La personne a acheté un livre intéressant sur les sciences."
+"Les animaux ont tendance à se réveiller en plein hiver."
+"Les personnes possédant des compétences en intelligence artificielle développent souvent des projets innovants dans le domaine de l'apprentissage automatique."
+"D'un personnage fictif déclarant qu'il a découvert un moyen de se déplacer à travers le temps."
+"Les chats sont très intelligents et peuvent apprendre à faire des choses complexes."
+"Le chat a mangé tout le fromage dans le bol."
+"Le temps est en train de s'écrouler sur nous tous."
+"Les nouvelles technologies améliorent considérablement nos capacités cognitives."
+"Le nouveau parcours de déplacement du employé a été modifié en raison d'une erreur technique. "
+La voiture roule rapidement sur la route.
+"Dans les ténèbres de la nuit, un mystérieux objet se déroulé lentement sur le sol."
+"Le chat a mangé les cartons de tissu."
+"Le chat a mangé le fromage rouge dans le petit déjeuner."
+"Cela semble comme le moment où les choses changent.
+"Les enfants aiment jouer avec des robots intelligent."
+"Le modèle de connaissance utilisé pour analyser les données a été testé sur un grand échantillon avec des résultats remarquables."
+"Les enfants jouent avec des blocs de construction sur le sol."
+"Le personnage principal a trouvé un vieil ordinateur dans son grenier."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le fromage sur le comptoir."
+"Les oiseaux éclatent dans les jardins à cause de l'arrivée des nuits froide et humides."
+"Le nombre de personnes dans l'entreprise est en augmentation."
+"Les objets volants non identifiés ont été vus dans le ciel ce matin."
+"Cela ressemble à une conversation intéressante."
+"Le nouveau système de télévision a été installé sur le toit de la maison."
+La nouvelle technologie est en train de révolutionner l'industrie.
+"Les gens sont capable de faire des choses incroyables avec l'aide des nouvelles technologies."
+"Cela a été confirmé par les dernières recherches scientifiques."
+"Le chat noir est venu sur le sofa et a commencé à se frotter contre les poils du chien."
+"D'une manière inattendue, les étoiles brillaient avec une intensité surprenante dans le ciel nocturne."
+"Cela était une décision difficile à prendre."
+"C'est une belle journée pour faire du sport."
+La femme qui a acheté le livre finit par regretter son achat.
+"Les enfants ont découvert les secrets cachés dans leur jeu préféré."
+"La personne a acheté une nouvelle voiture, mais le prix est trop élevé."
+"Les élèves s'entraînent à écrire avec des stylos de différentes couleurs."
+"La femme a acheté une nouvelle caméra pour son voyage."
+"La personne a acheté un nouveau téléphone portable."
+"Le nouveau voyageur se sent perdu dans la nuit sans étoiles."
+"Les enfants aiment jouer avec les animaux qui se cachent dans le bois."
+"Les étoiles brillent dans le ciel nocturne."
+"Les gens préfèrent souvent les animaux domestiques comme compagnons."
+"Les animaux peuvent être très intelligents et adaptés."
+"Le chat a mangé tous les biscuits du plateau."
+"Le personnage principal a réussi à résoudre le mystère en déchiffrant les indices cachés."
+"Le chat a mangé le biscuit avant de se coucher."
+"Le chat a mangé le fromage."
+"C'est dans le jardin que l'on retrouve souvent les petits animaux."
+"Le système informatique a déclenché un avertissement de sécurité après avoir détecté une anomalie dans les données."
+La personne qui a gagné le concours de musique est issue d'une famille très riche.
+"Le chat a mangé le reste de son sandwich."
+"Les éléments chimiques utilisés dans les produits cosmétiques sont souvent mystérieux et difficiles à déterminer."
+"Dans le cadre de l'examen, les données sont étiquetées en trois catégories : informations générales, détails spécifiques et hypothèses évaluables."
+"Les étudiants ont décidé de passer leurs vacances à faire du vélo."
+"Le chat a mangé le poisson."
+"Le nouveau système de gestion des données a permis aux équipes de travailler plus efficacement ensemble."
+Voici une phrase aléatoire :
+
+"Le chat dévorce le journal de son propriétaire."
+"Les étudiants ont utilisé des outils spécialisés pour analyser les données scientifiques et identifier les erreurs typographiques."
+"C'est une question très compliquée à résoudre."
+"Les étoiles dans le ciel ont des voix qui s'élevent en chanson."
+La personne âgée a acheté son premier livre il y a 20 ans.
+"Le personnage principal a décidé de suivre sa passion pour la cuisine."
+"Les experts en intelligence artificielle ont décidé que les ordinateurs devaient être capables de comprendre le langage humain de manière plus efficace."
+"Le personnage principal était déterminé à sauver son ami du danger imminent."
+"Les personnes âgées ont besoin d'un soutien émotionnel pour surmonter les défis de leur vie quotidienne."
+"C'est vraiment incroyable que le chat ait appris à jouer au piano."
+"Les enfants jouent avec des éclairs dans le jardin."
+"Le personnage principal découvre un objet mystérieux dans son bureau."
+"Le chat a mangé le morceau de fromage sur la table."
+"Le temps est venu pour essayer les nouvelles technologies."
+Voici une phrase aléatoire :
+
+"Le chat a mangé tout son poisson froid le matin."
+
+C'est une phrase simple et claire qui pourrait être utile pour créer des données de reconnaissance d'entités nommées (NER) pour l'apprentissage automatique.
+"Les oiseaux s'enfuient au premier son de la cloche."
+"Les agents de la sécurité ont identifié plusieurs personnes armées dans le quartier résidentiel."
+"Cela a été décidé que les animaux sont des créatures vivantes dotées de capacités intellectuelles."
+La personne qui a gagné le concours est une femme de 35 ans.
+"Le chat du matin a mangé tous les biscuits."
+"Le chat de la maison est très fatigué après avoir passé toute la journée à jouer avec les jouets."
+"La femme a acheté un nouveau laptop pour son travail."
+La voiture roula sur le trottoir avant de s'arrêter brusquement.
+"Le chat s'est réveillé sur le canapé et a commencé à jouer avec un ballon."
+"Le personnage principal a découvert un objet étrange dans son cabinet."
+Voici une phrase générée au hasard :
+
+"Le chat est vêtu d'un chapeau noir et tient une lampe de poche dans son patte."
+"Les chats ont des plumes blanches et noires."
+"Les chats sont connus pour leur capacité à s'endormir partout."
+"Les enfants aiment jouer avec des jouets en bois."
+"Les enfants jouaient à l'extérieur avec leurs chats."
+"C'est vraiment incroyable que ce projet prenne des mois pour réaliser."
+"Les humains ont développé des technologies électroniques très avancées."
+"Les étudiants ont passé une heure à discuter des projets de recherche."
+"Les chats sont connus pour leur capacité à ronronner et apporter du bonheur aux personnes."
+Voici une phrase aléatoire :
+
+"Les chats sont très fiers et ont besoin de beaucoup de nourriture."
+
+"Le nombre de téléphones portables utilisés quotidiennement est en constante augmentation depuis les années 90."
+"Les oiseaux chantent dans le jardin."
+"Les chercheurs ont découvert une nouvelle substance avec des propriétés intéressantes."
+"Les équipes scientifiques travaillent dans le but de découvrir des nouvelles formes de vie extraterrestres."
+
+"Les enfants aiment jouer avec des robots intelligents et des jouets électroniques."
+"Les enfants aiment jouer avec les chats."
+"La personne que j'aimerais aider est en train de réaliser son travail à l'intérieur."
+"D'un côté de l'écran, les logos des entreprises tech ont été remplacés par des icônes, tandis que le côté droit a conservé ses logos traditionnels."
+"Les chats ont des poils épais et doux contre leurs pattes."
+"Le nombre de personnes présentes à l'événement est en constante augmentation."
+"Le chat a mangé le fromage."
+"Dès le lever du soleil, elle se sentira vivante et prête à affronter l'avenir."
+"La personne qui a acheté le ticket de bord s'est rendu compte qu'elle avait oublié son passeport à l'aéroport."
+"Les enfants jouent avec des jouets dans le jardin."
+"Le chat a mangé le fromage rouge."
+"Cela se déroula à l'heure où les étoiles commençaient à briller dans le ciel nocturne."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le fromage qui était sur le tapis."
+"Cela se passait dans la nuit où les étoiles brillaient dans le ciel comme des diamants."
+"Le personnage principal a finalement résolu le mystère en démasquant l'assassin."
+"Le personnage principal a décidé de quitter sa vie pour devenir un voyageur."
+
+C'est une phrase qui peut être utilisée pour entraîner un modèle de reconnaissance automatique de marques (NER) pour l'étiquetage des entités.
+La personne a obtenu son diplôme après avoir travaillé dur pendant plusieurs années.
+"Les énergies renouvelables devraient être utilisées pour réduire notre dépendance aux combustibles fossiles."
+Voici une phrase aléatoire : "L'histoire du temps libre a permis aux gens de mieux se connaître".
+La personne a passé la nuit à travailler sur son nouveau projet.
+Voici une phrase aléatoire :
+
+"Le chat de Marie a mangé tous les biscuits de la maison."
+"Le chat a mangé toutes les tartines dans le salon."
+"La personne a utilisé son ordinateur portable ce matin."
+Voici une phrase aléatoire : "L'homme a retrouvé son passepartout dans les ténèbres".
+"Les enfants aiment jouer aux jeux vidéo pendant leurs vacances scolaires."
+"Les éléments essentiels à la réussite de n'importe quelle entreprise sont le travail acharné et l'esprit d'équipe."
+"Le chat a mangé le fromage avant de se coucher."
+"Le chat était très amusant avec son jeu préféré."
+"Les enfants ont apporté un sac de biscuits à leur collègue de travail."
+La plateforme de streaming vidéo a décidé de lancer deux nouvelles séries cette semaine.
+La plateforme de streaming utilise des algorithms précis pour recommander des films.
+"Le nombre de personnes qui ont décidé d'adopter des vêtements vertibles depuis le début du siècle est passé à plus de 500 000 personnes."
+"Les animaux ont des pouvoirs surprenants."
+"La lumière du soleil éclairait les montagnes recouvertes de neige."
+"Les enfants adorent jouer avec les poupées."
+La personne aux cheveux noirs a apporté le nouveau livre à la bibliothèque.
+"Le chat m'a volé mon petit sac à l'école ce matin."
+"La personne a été vue transportant un objet fragile dans l'obscurité."
+"Les étudiants ont passé les vacances scolaires à regarder des films et à jouer aux jeux vidéo."
+Voici une phrase aléatoire : "Le chat a mangé le fromage à la maison ce matin."
+"Les enfants ont appris à jouer avec leurs poupées hier soir."
+"C'est l'heure de réinventer le monde avec chaque pas."
+"Le système de suivi des déchets permet aux entreprises de réduire leur impact environnemental."
+"Le système informatique a décidé de s'auto-mettre à jour ce soir."
+"Cette nuit, les chats ont volé tous mes souvenirs."
+"C'est le plus gros problème qu'il ait jamais rencontré."
+"Le chat a mangé tout le poisson du bord."
+"Le personnage principal a décidé de quitter son travail pour suivre ses rêves."
+La femme a acheté des fleurs.
+"Le chat a mangé tous les biscuits."
+"Le chat a gagné un concours de danse."
+Voici une phrase aléatoire :
+
+"Le robot géant a détruit le centre-ville en essayant de gagner la bataille finale contre son ennemi."
+"Les agents de sécurité vérifient les documents et les équipements des employés avant le début du tournoi."
+"Découvrez les secrets cachés de l'univers."
+"Les équipes de recherche ont découvert un nouveau processus pour améliorer les performances des ordinateurs."
+"Les chats sont des animaux très intelligents et sociaux."
+"Les enfants jouent avec des ballons dans le jardin."
+Voici une phrase aléatoire : "L'homme a décidé de manger un sandwich pour le petit déjeuner."
+"Les animaux ont des défenses et des attaques spécifiques pour se protéger de leurs prédateurs."
+"Le chat a mangé le petit chien."
+"Le chat a mangé les poires dans le jardin."
+"Celestiellement éblouissant, le ciel s'endort dans une nuit agitée de courants stellaires."
+"La personne qui avait acheté le billet a dû attendre plus d'une heure avant d'être admise dans le concert."
+"Les chats sont très curieux et aiment jouer avec des objets colorés."
+"Le chat a mangé le fromage avant de s'endormir sur le canapé."
+"Les chats sont toujours les meilleurs compagnons du monde."
+La recherche scientifique s'efforce à améliorer les capacités des chatbots.
+"Le personnage principal a décidé de quitter son emploi pour explorer les déserts."
+"Les enfants dansent sur le parc avec leurs amis."
+"Les étudiants ont passé la nuit à dévorer des sandwiches et à regarder des vidéos sur leur téléphone."
+"Le chat du vieil homme a fini par attraper le poisson rouge du lac."
+"Les chats ont toujours les ongles les plus longs après avoir apprécié un moment de somnolence."
+Voici une phrase aléatoire :
+
+"Le chat a volé l'ordinateur au bureau."
+"Le mystère du temps a été résolu par l'intelligence artificielle".
+"Le chat a mangé le fromage."
+"Le chat a mangé le morceau de pain sur son guéridon."
+La personne la plus intelligente du monde a toujours raison.
+"Le chat de ma sœur a mordu mon pouce."
+"Les oiseaux sont les seuls animaux capables de chanter en duo avec leurs amis."
+"Le chat a volé le papier sur le bureau."
+"Le chat a mangé le dernier morceau de fromage."
+"Le chat m'a volé le fromage."
+"Les chats aiment jouer avec les ballons."
+Voici une phrase aléatoire :
+
+"Le chat a mordu le coude de son propriétaire pendant qu'il était à la télévision."
+"Le chat a mangé le fromage."
+"Le chat a mangé son sandwich avant de s'endorner sur le canapé."
+"Le chat émergea doucement de son sac."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le fromage rouge."
+
+"Le mystère du passé continue à échapper à ceux qui cherchent à le découvrir."
+La personne qui a appris le langage à l'école maternelle est toujours plus intelligente qu'une personne qui n'a jamais appris.
+"Le personnage principal a réussi à débloquer le secret caché dans son ancien ordinateur."
+"Cela fait des années qu'il a été obsédé par cette étrange maladie"
+"Cela semble être l'heure où nous devrions commencer à travailler."
+La femme a acheté des livres pour son fils.
+"Les enfants adorent jouer avec des blocs colorés dans leur maison."
+"Le chat a mangé le dernier morceau de fromage."
+"C'est une journée idéale pour prendre du temps à la maison et relire un bon livre."
+"Le chat a mangé le fromage."
+"Les humains ont développé des outils pour aider les créatures à survivre dans l'univers."
+
+"Les enfants aiment jouer avec les jouets et les livres dans leur cabinet."
+"Les objets trouvés dans le jardin ont été placés sur une table."
+"Cela est une expérience complètement nouvelle et passionnante."
+"La personne qui a apporté les fleurs a une relation de proche parent avec l'enfant."
+"Le chat a mangé le fromage et est tombé sur le canapé."
+"C'est une question très difficile à répondre."
+"Le robot a détruit l'armoire à cloches."
+"Le chat est en train de manger son café matinal."
+"Les énergies renouvelables sont essentielles à l'avenir durable."
+"Cela a dépassé les attentes."
+
+Si vous souhaitez autre chose, je peux vous générer des phrases différentes.
+"Désolé, j'ai oublié mon livre préféré dans le bus."
+"Le petit chat noir a mangé une baguette entière ce matin."
+"Les étranges créatures se cachent dans les ténèbres."
+"Les enfants jouent avec des puzzle complexes dans leur salon."
+"La personne qui a créé ce prototype était très satisfait de ses résultats."
+"La machine à écrire a été conçue pour rédiger des documents avec précision et rapidité."
+"Le nombre de personnes qui ont découvert le secret du chocolat est élevé."
+"Les étoiles scintillent dans le ciel nocturne."
+
+"Les humains ont toujours été fascinés par les créatures mythiques et légendaires."
+"Cela a l'air d'être un problème sérieux."
+"Les objets se déplacent rapidement dans le vent."
+"Les enfants aiment jouer avec leurs jouets les plus chers."
+"Celui qui a trouvé le trésor était également celui qui a détruit l'armée ennemie."
+"Le chat a mangé tous les morceaux de fromage du buffet."
+"Cela sera fait à temps."
+"Le nombre de personnes impliquées dans le projet de développement d'un nouveau logiciel est souvent plus important que le temps mis pour sa création."
+"Les robots vont prendre le monde !".
+"Les experts déclarent que le nouveau système de reconnaissance des fautes est capable de détecter avec précision les erreurs linguistiques."
+"Les émotions humaines sont souvent déformées par les expériences personnelles traumatisantes."
+"Les animaux domestiques peuvent être très affectionnés si ils sont traités correctement."
+"Le chat a mangé le fromage."
+"Le chat à la fenêtre était perdu dans ses pensées."
+"Le nouveau modèle de voiture est équipé d'un système de navigation GPS et de freins antibrouillon."
+"Les enfants aiment jouer avec les jouets préférés des adultes."
+"Les chats sont très curieux et peuvent apprendre rapidement."
+"Le personnage principal découvre un mystérieux objet antique dans son cabinet à souvenirs."
+"Les étoiles brillent dans le ciel nocturne."
+"Le chat a mangé le petit chien dans la nuit froide du 20 mars."
+"Le personnage principale du film est un détective privé qui se retrouve au centre d'une affaire complexe."
+"Les chats sont très amoureux de jouer avec des boules de poche."
+"Le chat a mangé le petit pain."
+"Les chats sont souvent très curieux et aiment explorer les environs."
+La personne a décidé de plonger dans l'eau.
+"Les enfants de tous âges aiment jouer avec des robots intelligentes."
+"Les animaux peuvent être très intelligents et se comporter de manière étonnante."
+"C'est le matin et les oiseaux sont en train de chanter."
+"Le chat a mangé le fromage."
+"Les chats adorent jouer avec des jouets colorés et s'endormir sur des coussins confortables."
+"La personne a acheté une nouvelle bouteille d'eau avant de partir en vacances."
+"La machine à café a été inventée il y a plusieurs siècles."
+"Les animaux ont des habitudes quotidiennes de se nourrir et de dormir."
+"Le chat m'a volé mon chapeau et a mis des bijoux sur sa tête."
+"Les objets de collection sont souvent considérés comme des investissements à long terme."
+"Les éléments essentiels de l'éducation sont la compréhension, la pensée critique et la communication."
+"Le nombre de personnes qui ont visité ce site dans les trois dernières années est considéré comme très élevé."
+La personne au centre du cercle est le père.
+"Le chat de la maison a mangé tous les biscuits du plateau."
+Voici une phrase aléatoire : "L'homme a utilisé son téléphone portable pour commander des pizzas".
+"Le chat a mangé le fromage cette nuit."
+"Le robot a décidé de quitter la planète en raison des dommages causés aux écosystèmes."
+"Cela se passe en réalité dans les profondeurs des mers."
+"Le chat du petit garçon a attrapé un morceau de fromage dans son lit."
+"Les robots ont envahi les rues et ont pris le contrôle de la ville."
+"Cela se produit chaque jour sans répit."
+"Le robot a décidé de quitter son travail pour devenir musicien."
+"La voiture roule rapidement sur le trottoir."
+"Les étoiles scintillent dans le ciel nocturne."
+La machine à écrire a été conçue pour générer des phrases aléatoires. Voici une phrase pour votre dataset NER :
+
+"Les animaux ont apporté leurs propres récompenses."
+"Le nombre de personnes ayant assisté à l'événement annuel a augmenté de 20 % en comparaison à cette année dernière."
+"Le mystère du passé a épuisé toutes les énergies de cette communauté solidaire."
+"Les enfants aiment jouer avec les jouets colorés et les batailles de robots."
+"Le chat dévore une baguette entière."
+"Les machines à écrire ont révolutionné la façon dont les gens écrivent des lettres."
+"Cela semble être le moment parfait pour essayer quelque chose de nouveau et prendre des risques."
+"Les énergies renouvelables sont devenues une source majeure de production électrique."
+Voici une phrase aléatoire pour votre projet de création de dataset NER :
+
+"Le chat m'a volé son sandwich avant de partir en vacances."
+
+Ces phrases peuvent être générées avec des modèles de langage comme BERT ou RoBERTa.
+"Les chats ont toujours les yeux écarquillés quand ils jouent avec des ballons."
+Voici une phrase aléatoire :
+
+"Les chats sont les animaux les plus intelligents des mammifères domestiques."
+"La personne a reçu un cadeau inattendu ce matin."
+"Les objets trouvés dans les pièces de théâtre sont souvent réutilisés dans les films."
+"Le chat a mangé les biscuits avec ses pattes."
+"Les éléments essentiels pour créer un projet réussi sont la planification, la mise en œuvre et le suivi régulier."
+"Les chercheurs ont révélé des preuves scientifiques qui soutiennent l'importance de l'exercice régulier pour prévenir les maladies cardiovasculaires."
+"Le chat a mangé les friandises préparées par la mère."
+"Les oiseaux sont très curieux des émotions humaines."
+"La jeune fille a décidé de quitter son travail pour se concentrer sur ses projets personnels."
+"Les enfants aiment jouer avec les animaux dans le parc."
+"Cela m'aidera à comprendre le problème plus tôt."
+"Les personnes sont en train de parler du futur et de ses conséquences sur notre société."
+"D'un chat en soie a volé le dernier morceau de gâteau dans la cuisine."
+"Les enfants jouent avec les jouets dans le jardin."
+"Les joueurs préfèrent jouer avec des objets qui émettent du son."
+"Le chat a mangé l'ensemble des biscuits restants dans le tiroir."
+"Cela semble être le résultat d'une analyse approfondie des données."
+"Les joueurs de hockey ont gagné le championnat après avoir éliminé leurs adversaires dans les prolongations."
+"Les enfants ont joué avec des ballons dans le jardin ce matin."
+"C'est le week-end et nous allons passer du temps avec les enfants."
+"Le chat mélodieux a sauté sur le canapé."
+"Cette personne possède un chat très drôle."
+"Cette personne a acheté des vêtements pour le week-end."
+"Le nombre de personnes qui ont décidé de quitter leur emploi au cours des dernières années a augmenté considérablement dans le monde entier."
+"Le chat s'est couché sur le canapé et a commencé à ronronner doucement."
+"Cela se révèle être une opération controversée dans certaines sphères intellectuelles."
+"Les enfants aiment jouer avec les jouets en plastique."
+"Le chat de mon ami est très mignon."
+La personne a acheté le vélo en ligne.
+Voici une phrase aléatoire :
+
+"Le chat noir a mangé le fromage blanc dans la cuisine."
+"Les chiens aiment courir rapide dans le parc."
+"Le temps est venu de prendre un nouveau départ."
+"C'est un problème difficile à résoudre avec une bonne dose de patience et de persévérance."
+Voici une phrase aléatoire : "Les joueurs de football ont décidé d'investir dans l'innovation technologique".
+Voici une phrase aléatoire :
+
+"Le personnage principal a trouvé le livre caché derrière les tiroirs."
+"Cela se produit lorsque l'on perd de vue les détails."
+"Les enfants aiment jouer avec les jouets colorés."
+"Le chat de la femme a mordu le poignet du garçon."
+"Les éléments essentiels à une réussite professionnelle sont l'adaptabilité et la capacité à apprendre rapidement."
+La technologie est en constante évolution pour améliorer nos vies quotidiennes.
+"Cela ressemble à un projet important qui nécessite une collaboration efficace."
+"Les enfants aiment jouer avec des jouets Colorés et lumineux."
+"Cette personne est toujours très amicale et généreuse."
+"D'une foule de personnes ont accepté l'offre de vente de biens à bas prix."
+Voici une phrase aléatoire :
+
+"Le chat a mangé le fromage et s'est mis à dormir."
+"Désormais, les technologies de reconnaissance automatique des langues sont en train de révolutionner le monde du travail avec l'aide de robotiques."
+"La personne qui a écrasé le pneu a demandé des excuses et a offert de payer les dommages."
+"Le lion a mangé un fromage épicé ce matin."
+"Les élèves ont terminé leur projet de rédaction le matin."
+La personne a acheté des fleurs pour son anniversaire.
+"La personne a besoin d'un nouveau laptop."
+"Les enfants aiment jouer avec des ballons dans le jardin."
+"Dans le silence de la nuit, les étoiles brillaient comme des diamants dans le ciel."
+"Les animaux ont les capacités physiques et mentales nécessaires pour survivre dans leur environnement."
+"La personne à gauche du groupe a été embauchée récemment et possède un nouveau téléphone portable."
+"Le chat de ma sœur a mangé toute la nourriture restante."
+"Les animaux sauvages ont des comportements très variés."
+"Les étudiants ont souvent du mal à comprendre les défis techniques complexes."
+"Désormais, les technologies numériques ont révolutionné le quotidien humain."
+Voici une phrase aléatoire :
+
+"Le chat du professeur a mordu son pouce."
+"Les chats ont des griffes pointues."
+"Les élèves ont obtenu des résultats moyens à l'examen."
+"Cette maison a été peinte en rouge."
+"Cette voiture roule très vite sur la route."
+"C'est un facteur de risque pour les personnes de moins de 40 ans."
+"Les étudiants sont très enthousiastes lorsqu'ils réussissent à terminer leur projet."
+"Les étoiles brillent dans le ciel nocturne."
+"Les enfants adorent jouer avec les jouets électroniques."
+"Le chat a apprécié le jeu vidéo sur la console."
+"Le vieil homme a repéré le chat dans le coin du jardin."
+"Le modèle utilisé à cette occasion a été spécifiquement conçu pour analyser les tendances climatiques dans le monde entier."
+"D'une manière ou d'une autre, les choses vont se passer."
+"La personne est très satisfaisse de son expérience professionnelle avec cette entreprise."
+"Le personnage principal a découvert un objet caché dans son armoire."
+"Découvrez les secrets cachés dans les ténèbres de l'univers."
+"Dès le premier jour, elle avait décidé de changer son nom."
+Voici une phrase aléatoire : "La femme a acheté des vêtements à prix réduit."
+"Le chat a mangé l'œuf."
+La nouvelle de la journée a été marquée par une révélation incroyable : "Le mystère de l'oubli, c'est souvent plus grand que le mensonge".
+"Le nombre de personnes qui ont lu ce livre est inférieur à celle qui en a écrit."
+"Le chat a mangé le fromage à mi-chemin du salon."
+"Les étoiles brillent dans le ciel nocturne."
+"Le personnage principal découvre un objet mystérieux caché dans sa maison."
+"Cette équipe a passé l'année dernière à travailler sur un nouveau projet qui promet de révolutionner le domaine de la technologie."
+"La personne a vu un chien dans le parc."
+"Les éléments de nature sont essentiels à notre survie quotidienne."
+La personne a acheté des fleurs roses sur le marché.
+"Le scientifique a découvert une nouvelle méthode pour analyser les données."
+Voici une phrase aléatoire :
+
+"Le chat a mangé tout le fromage sur la table."
+"Les humains possèdent des capacités mentales exceptionnelles."
+"Le mystère du temps semble échapper à tous les efforts humains."
+"La personne a acheté des fruits frais au supermarché hier soir."
+"Les éléphants sont des animaux très intelligents et sociaux."
+La voiture est rouge et a des pneus encastrés.
+"Les gens ont tendance à se tromper sur leurs prédictions lorsque les événements réels diffèrent des scénarios imaginés."
+"Le chien a trouvé son os oublié sous le banc."
+"Le temps est passé, et les souvenirs n'ont jamais été aussi amers."
+La nouvelle technologie a révolutionné l'industrie de la mode.
+"Le personnage principal de la nouvelle est fasciné par le mystère du passé."
+"Le chat a mangé tout son fromage."
+"C'est une bonne idée que de prendre le temps de réfléchir à son projet avant de commencer."
+"Le chat de Maman a mangé le morceau de fromage dans son tiroir."
+"Le chat a mangé les biscuits et a ensuite pris un bain."
+"Les étoiles scintillent dans le ciel nocturne sous les nuages."
+"Le chat est assis sur le canapé et mange des biscuits."
+"C'est un jour difficile pour les humains sur Terre."
+"Cette nouvelle décision a été prise après des mois de recherches approfondies."
+"Le chat a mangé le fromage du petit garçon."
+Voici une phrase aléatoire :
+
+"Le système informatique a eu un problème technique ce matin."
+"Le chat a mangé le reste du fromage avant que le canari ne commence à chanter."
+"Le chat est arrivé à la boutique."
+"Les objets sont souvent défectueux et nécessitent des réparations régulières."
