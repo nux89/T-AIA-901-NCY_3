@@ -6,6 +6,11 @@ import tempfile
 import logging
 import subprocess
 from utils.speech_to_text import speech_to_text_from_audio
+from modules.nlp_utils import text_extraction
+from modules.djikstra_utils import get_trajet_avec_etape
+from modules.djikstra_utils import get_trajet
+from utils.trajet_executor import execute_trajets
+
 
 logging.basicConfig(level=logging.INFO)
 
@@ -58,9 +63,28 @@ async def speech(audio: UploadFile = File(...)):
         os.remove(temp_audio_path)
         os.remove(converted_audio_path)
 
+        # Construire le dataframe 
+        import pandas as pd
+        # Lire le fichier parquet
+        df = pd.read_parquet("../data/liste-des-gares.parquet")
+
+        # Utilsier la fonction pour extraire les informations
+        liste_des_gares = text_extraction(transcription_result["text"], df)
+
+        logging.info(liste_des_gares)
+
+        ville_depart = liste_des_gares["depart_city_extracted"]
+        ville_arrivee = liste_des_gares["arrival_city_extracted"]
+        etapes = liste_des_gares["step_city_extracted"]
+
+        # Exécuter les trajets
+        results = execute_trajets(liste_des_gares)
+
+        logging.info(results)
+
         return {
             "success": True,
-            "transcription": transcription_result["text"],
+            "transcription": liste_des_gares,
             "language": transcription_result["language"]
         }
 
