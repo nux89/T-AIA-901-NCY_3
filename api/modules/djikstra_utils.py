@@ -200,22 +200,22 @@ def get_trajet_avec_etape(start, etape, goal, current_time):
 
 
 # Example usage of the get_trajet function
-start = 'Gare de Granville'
-goal = 'Gare de Le Havre'
-current_time = "23:00:00"
+# start = 'Gare de Granville'
+# goal = 'Gare de Le Havre'
+# current_time = "23:00:00"
 
-path, total_distance, detailed_info = get_trajet(start, goal, current_time)
+# path, total_distance, detailed_info = get_trajet(start, goal, current_time)
 
-# Print the result
-if path:
-    print(f"Le chemin le plus court de {start} à {goal} en partant à {current_time} est: {path}")
-    print(f"La durée totale est: {total_distance} minutes")
+# # Print the result
+# if path:
+#     print(f"Le chemin le plus court de {start} à {goal} en partant à {current_time} est: {path}")
+#     print(f"La durée totale est: {total_distance} minutes")
     
-    print("\nDétails des trajets :")
-    for info in detailed_info:
-        city1, city2, wait_time, adjusted_departure_time = info
-        print(f"De {city1} à {city2}, temps d'attente : {wait_time} minutes, heure de départ ajustée : {adjusted_departure_time}")
-else:
-    print(f"Aucun chemin disponible de {start} à {goal} pour l'heure spécifiée.")
+#     print("\nDétails des trajets :")
+#     for info in detailed_info:
+#         city1, city2, wait_time, adjusted_departure_time = info
+#         print(f"De {city1} à {city2}, temps d'attente : {wait_time} minutes, heure de départ ajustée : {adjusted_departure_time}")
+# else:
+#     print(f"Aucun chemin disponible de {start} à {goal} pour l'heure spécifiée.")
 
 

@@ -69,4 +69,9 @@ def execute_trajets(data):
                     else:
                         logging.warning(f"Aucun trajet trouvé de {departure} à {arrival} via {step}.")
     
+        # Retourner le plus court trajet
+    if results:
+        shortest_trip = min(results, key=lambda x: x["total_distance"])
+        return shortest_trip
+        
     return results

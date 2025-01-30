@@ -73,20 +73,20 @@ async def speech(audio: UploadFile = File(...)):
 
         logging.info(liste_des_gares)
 
-        ville_depart = liste_des_gares["depart_city_extracted"]
-        ville_arrivee = liste_des_gares["arrival_city_extracted"]
-        etapes = liste_des_gares["step_city_extracted"]
+        # Exécuter les trajets et récupérer le plus court
+        shortest_trip = execute_trajets(liste_des_gares)
 
-        # Exécuter les trajets
-        results = execute_trajets(liste_des_gares)
+        logging.info(shortest_trip)
 
-        logging.info(results)
-
-        return {
-            "success": True,
-            "transcription": liste_des_gares,
-            "language": transcription_result["language"]
-        }
+        if shortest_trip:
+            return {
+                "success": True,
+                "transcription": liste_des_gares,
+                "language": transcription_result["language"],
+                "shortest_trip": shortest_trip,
+            }
+        else:
+            raise HTTPException(status_code=404, detail="Aucun trajet trouvé.")
 
     except ValueError as ve:
         raise HTTPException(status_code=422, detail=str(ve))
