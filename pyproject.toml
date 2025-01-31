@@ -11,6 +11,6 @@ dependencies = [
     "pandas>=2.2.3",
     "pip>=24.2",
     "pyarrow>=17.0.0",
-    "spacy>=3.8.2",
+    "spacy[transformers]>=3.8.2",
     "speechrecognition>=3.10.4",
 ]
