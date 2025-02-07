@@ -1,25 +1,28 @@
-'use client'
+"use client";
 
-import { useState } from 'react'
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 
 export default function TravelForm() {
-  const [input, setInput] = useState('')
-  const [result, setResult] = useState('')
+  const [input, setInput] = useState("");
+  const [result, setResult] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
+    e.preventDefault();
     // Ici, vous devrez implémenter l'appel à votre API de traitement NLP
     // Pour l'instant, nous allons simplement simuler une réponse
-    setResult(`Traitement de la requête : "${input}"`)
-  }
+    setResult(`Traitement de la requête : "${input}"`);
+  };
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <div>
-        <label htmlFor="travelQuery" className="block text-sm font-medium text-gray-700 mb-1">
+        <label
+          htmlFor="travelQuery"
+          className="block text-sm font-medium text-gray-700 mb-1"
+        >
           Entrez votre demande de voyage
         </label>
         <Textarea
@@ -41,6 +44,5 @@ export default function TravelForm() {
         </div>
       )}
     </form>
-  )
+  );
 }
-
